@@ -1,0 +1,11 @@
+name = "bitter-queen-9f7c"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "escala_life_e_peace"
+database_id = "0e9f7e1a-ae71-4d9d-b2c1-86ff94acb60e"
+
+[triggers]
+crons = ["0 * * * *"]
